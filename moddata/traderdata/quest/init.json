@@ -4348,6 +4348,22 @@
                     "inraid": true,
                     "itemid": "支持纪念币_某某某",
                     "count": 1
+                },
+                {
+                    "$type": "hand",
+                    "autolocale": true,
+                    "id": "支持者纪念币收集要求37",
+                    "inraid": true,
+                    "itemid": "支持纪念币_月见",
+                    "count": 1
+                },
+                {
+                    "$type": "hand",
+                    "autolocale": true,
+                    "id": "支持者纪念币收集要求38",
+                    "inraid": true,
+                    "itemid": "支持纪念币_月随风",
+                    "count": 1
                 }
             ],
             "Failed": []

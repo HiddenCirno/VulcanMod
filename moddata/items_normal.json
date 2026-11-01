@@ -3678,6 +3678,62 @@
             ]
         }
     },
+    "支持纪念币_月见": {
+        "_id": "支持纪念币_月见",
+        "_targetid": "59faff1d86f7746c51718c9c",
+        "_name": "支持纪念币_月见",
+        "_props": {
+            "BackgroundColor": "yellow",
+            "Prefab": {
+                "path": "coin_yuejian.pack",
+                "rcid": ""
+            }
+        },
+        "_customprops": {
+            "$type": "lootable",
+            "Name": "纪念币\"月见\"",
+            "ShortName": "纪念币",
+            "Description": "火神集团三部发行的「支持者」系列纪念币中的一枚，为本Mod的支持者特别定制，使用纯金一次性压锻成型，纳米蚀刻技术绘制防伪图案，内置微型气体操纵场发生器，能够在硬币表面形成氮气保护层，能保存数万年依然光洁如新。",
+            "DefaultPrice": 202404,
+            "RagfairType": "5b47574386f77428ca22b2f1",
+            "CanFindInRaid": true,
+            "CustomLoot": false,
+            "CustomLootTarget": "59faff1d86f7746c51718c9c",
+            "isMoney": false,
+            "FixType": [
+                "Mods",
+                "Container"
+            ]
+        }
+    },
+    "支持纪念币_月随风": {
+        "_id": "支持纪念币_月随风",
+        "_targetid": "59faff1d86f7746c51718c9c",
+        "_name": "支持纪念币_月随风",
+        "_props": {
+            "BackgroundColor": "yellow",
+            "Prefab": {
+                "path": "coin_yuesuifeng.pack",
+                "rcid": ""
+            }
+        },
+        "_customprops": {
+            "$type": "lootable",
+            "Name": "纪念币\"月随风\"",
+            "ShortName": "纪念币",
+            "Description": "火神集团三部发行的「支持者」系列纪念币中的一枚，为本Mod的支持者特别定制，使用纯金一次性压锻成型，纳米蚀刻技术绘制防伪图案，内置微型气体操纵场发生器，能够在硬币表面形成氮气保护层，能保存数万年依然光洁如新。",
+            "DefaultPrice": 202404,
+            "RagfairType": "5b47574386f77428ca22b2f1",
+            "CanFindInRaid": true,
+            "CustomLoot": false,
+            "CustomLootTarget": "59faff1d86f7746c51718c9c",
+            "isMoney": false,
+            "FixType": [
+                "Mods",
+                "Container"
+            ]
+        }
+    },
     "开拓纪念币_AT": {
         "_id": "开拓纪念币_AT",
         "_targetid": "59faff1d86f7746c51718c9c",
@@ -31167,6 +31223,18 @@
                         "$type": "Item",
                         "name": "支持纪念币_某某某",
                         "itemid": "支持纪念币_某某某",
+                        "stackcount": 1
+                    },
+                    {
+                        "$type": "Item",
+                        "name": "支持纪念币_月见",
+                        "itemid": "支持纪念币_月见",
+                        "stackcount": 1
+                    },
+                    {
+                        "$type": "Item",
+                        "name": "支持纪念币_月随风",
+                        "itemid": "支持纪念币_月随风",
                         "stackcount": 1
                     }
                 ]
