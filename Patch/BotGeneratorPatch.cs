@@ -422,7 +422,7 @@ namespace VulcanMod
                 switch (botRoleLower)
                 {
                     case "bossbully":
-                        AddLootToInventory(__result.Inventory, "宿舍楼管理员钥匙".ConvertHashID(), "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, "宿舍管理员钥匙".ConvertHashID(), "Pockets", __result, context);
                         AddLootToInventory(__result.Inventory, ItemTpl.INFO_NOTE_WITH_CODE_WORD_VORON, "Pockets", __result, context);
                         break;
                     case "bosstagilla":
