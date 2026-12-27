@@ -64,6 +64,11 @@ namespace VulcanMod
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.装备组件, filter, context);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.防弹衣, filter, context);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.面部装备, filter, context);
+                // 5.0 官方新增的装备子标签：头饰 / 头盔部件 / 防弹插板 / 防弹胸挂
+                ItemUtils.AddItemToListByRagfairTag("6ae9cc935376091df20b76f5", filter, context);
+                ItemUtils.AddItemToListByRagfairTag("6ae9ccf8741d6092a70efdda", filter, context);
+                ItemUtils.AddItemToListByRagfairTag("6ae9cd795376091df20b76f7", filter, context);
+                ItemUtils.AddItemToListByRagfairTag("6ae9d5780fc1f93a280be353", filter, context);
             }
         }
 
@@ -81,6 +86,8 @@ namespace VulcanMod
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.机械钥匙, filter, context);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.电子钥匙, filter, context);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.特殊物品, filter, context, 1);
+                // 5.0 官方新增「密封容器」分类：压缩物品/压缩弹药/技能卡/奇点等礼盒已迁入此分类
+                ItemUtils.AddItemToListByRagfairTag("6ae9d6565931707d140fea25", filter, context, 1);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.特殊装备, filter, context, 1);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.次元博物, filter, context, 4);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.贵重物品, filter, context, 1);
@@ -99,6 +106,9 @@ namespace VulcanMod
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.注射器, filter, context, 1);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.药品, filter, context, 1);
                 ItemUtils.AddItemToListByRagfairTag(ERagfairTagsType.容器, filter, context, 1);
+                // 5.0 官方把狗牌 / 信号弹拆到了独立标签（机械钥匙 / 电子钥匙 / 子弹 的子分类已由 AddItemToListByRagfairTag 自动包含）
+                ItemUtils.AddItemToListByRagfairTag("6ae9c0e72db9ef0bf00dedd7", filter, context, 1); // 狗牌
+                ItemUtils.AddItemToListByRagfairTag("6af31f39a93832c705068322", filter, context, 1); // 信号弹
             }
         }
         public static void InitModBaseData(LoadModContext context)
@@ -122,9 +132,7 @@ namespace VulcanMod
             AssortUtils.RegisterAssort(modpath, "traderdata/assort_skillchest.json");
 
             QuestUtils.RegisterQuest(modpath, "traderdata/quest/init.json", "res/questimage/");
-            QuestUtils.RegisterQuest(modpath, "traderdata/quest/init_event.json", "res/questimage/");
             QuestUtils.RegisterQuestLogicTree(modpath, "traderdata/quest/logic.json");
-            QuestUtils.RegisterQuestLogicTree(modpath, "traderdata/quest/logic_event.json");
             QuestUtils.RegisterQuestRewards(modpath, "traderdata/quest/rewards_vanilla.json");
             QuestUtils.RegisterQuestRewards(modpath, "traderdata/quest/achievement_rewards_vanilla.json");
             AchievementUtils.RegisterAchievement(modpath, "traderdata/quest/achievement.json", "res/icon/");
@@ -773,9 +781,9 @@ namespace VulcanMod
             var recipes = databaseService.GetHideout().Production.Recipes;
             var quests = databaseService.GetQuests();
             // ⚠ 5.0 改名：BSG 把这一类物品的 "Bulletproof Helmet" 统一改成 "Assault Helmet"，
-            //   4.1 的 HEADWEAR_RYST_BULLETPROOF_HELMET_BLACK → 5.0 的 HEADWEAR_RYST_ASSAULT_HELMET_BLACK
+            //   4.1 的 HEADWEAR_RYST_BULLETPROOF_HELMET_BLACK → 5.0 的 HELMET_RYST_ASSAULT_HELMET_BLACK
             //   （同厂同色，已对照 5.0 的 ItemTpl 枚举确认：5.0 里已无任何 *_RYST_BULLETPROOF_* 成员）
-            var recipesblackalytn = recipes.Find(recipe => recipe.EndProduct == ItemTpl.HEADWEAR_RYST_ASSAULT_HELMET_BLACK);
+            var recipesblackalytn = recipes.Find(recipe => recipe.EndProduct == ItemTpl.HELMET_RYST_ASSAULT_HELMET_BLACK);
             recipesblackalytn.Requirements.RemoveAll(requirement => requirement.Type == "QuestComplete");
             recipesblackalytn.Locked = false;
             quests["60e71b62a0beca400d69efc4"].Rewards["Success"].RemoveAll(reward => reward.Type == RewardType.ProductionScheme);

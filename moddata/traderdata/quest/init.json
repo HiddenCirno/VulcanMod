@@ -4348,6 +4348,22 @@
                     "inraid": true,
                     "itemid": "支持纪念币_某某某",
                     "count": 1
+                },
+                {
+                    "$type": "hand",
+                    "autolocale": true,
+                    "id": "支持者纪念币收集要求37",
+                    "inraid": true,
+                    "itemid": "支持纪念币_月见",
+                    "count": 1
+                },
+                {
+                    "$type": "hand",
+                    "autolocale": true,
+                    "id": "支持者纪念币收集要求38",
+                    "inraid": true,
+                    "itemid": "支持纪念币_月随风",
+                    "count": 1
                 }
             ],
             "Failed": []
@@ -6535,7 +6551,7 @@
             },
             {
                 "$type": "customization",
-                "Target": "67471928d17d6431550563b5",
+                "Target": "68fb36dbd34d546909014ca7",
                 "Quest": "正式版赠礼",
                 "AvailableGameEdition": 16,
                 "Stage": 1,
@@ -6546,7 +6562,7 @@
             },
             {
                 "$type": "customization",
-                "Target": "6747193f170146228c0d2226",
+                "Target": "68fb36ac1494ff5562048865",
                 "Quest": "正式版赠礼",
                 "AvailableGameEdition": 16,
                 "Stage": 1,
@@ -6557,7 +6573,7 @@
             },
             {
                 "$type": "customization",
-                "Target": "6746fd09bafff85008048838",
+                "Target": "68fb36c5f91674307c06674d",
                 "Quest": "正式版赠礼",
                 "AvailableGameEdition": 8,
                 "Stage": 1,
@@ -6568,7 +6584,7 @@
             },
             {
                 "$type": "customization",
-                "Target": "67471938bafff850080488b7",
+                "Target": "68fb35fb2cff66eb7a008ea8",
                 "Quest": "正式版赠礼",
                 "AvailableGameEdition": 8,
                 "Stage": 1,
@@ -6986,7 +7002,7 @@
                 {
                     "$type": "quest",
                     "id": "拥抱永恒_Peacekeeper任务",
-                    "questid": "5b47574386f77428ca22b345",
+                    "questid": "60e71ce009d7c801eb0c0ec6",
                     "status": 16,
                     "locale": "向Peacekeeper证明你的能力"
                 },
@@ -7000,7 +7016,7 @@
                 {
                     "$type": "quest",
                     "id": "拥抱永恒_Ragman任务",
-                    "questid": "5dc53acb86f77469c740c893",
+                    "questid": "60e71dc67fcf9c556f325056",
                     "status": 16,
                     "locale": "向Ragman证明你的能力"
                 },

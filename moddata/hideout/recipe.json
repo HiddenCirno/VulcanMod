@@ -786,7 +786,7 @@
         "ID": "崭新33搓战痕",
         "Area": 10,
         "AreaLevel": 3,
-        "Output": "战痕3x3",
+        "Output": "68f8e04eae031982b00e7aaf",
         "OutputCount": 1,
         "Time": 60,
         "NeedFuel": false,
@@ -815,7 +815,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "战痕3x3": 1,
+                "68f8e04eae031982b00e7aaf": 1,
                 "5e2af22086f7746d3f3c33fa": 1
             }
         }
@@ -825,7 +825,7 @@
         "ID": "LV腰包配方",
         "Area": 2,
         "AreaLevel": 3,
-        "Output": "LV腰包",
+        "Output": "68d55968ca9935b3f10607a9",
         "OutputCount": 1,
         "Time": 3600,
         "NeedFuel": false,
@@ -845,7 +845,7 @@
         "ID": "LV33配方",
         "Area": 2,
         "AreaLevel": 3,
-        "Output": "LV3x3",
+        "Output": "68f117b8121d878a2303eee0",
         "OutputCount": 1,
         "Time": 3600,
         "NeedFuel": false,
@@ -865,7 +865,7 @@
         "ID": "LV钱包配方",
         "Area": 2,
         "AreaLevel": 3,
-        "Output": "LV钱包",
+        "Output": "6937eccbfd921faceb0dfecd",
         "OutputCount": 1,
         "Time": 3600,
         "NeedFuel": false,
@@ -894,7 +894,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "LV3x3": 1,
+                "68f117b8121d878a2303eee0": 1,
                 "英雄之证": 1
             }
         }
@@ -915,8 +915,8 @@
                 "590c2d8786f774245b1f03f3": 1
             },
             "Item": {
-                "左半边比特币": 1,
-                "右半边比特币": 1,
+                "68f11adfcd0babab2c0fb003": 1,
+                "68f119c6121d878a2303eee3": 1,
                 "5e2af22086f7746d3f3c33fa": 1
             }
         }
@@ -1011,7 +1011,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Prapor小人": 1,
+                "68f25c64b2b53abd200b954f": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1031,7 +1031,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Therapist小人": 1,
+                "68f25ce9b2b53abd200b9551": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1051,7 +1051,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Fence小人": 1,
+                "68f25da3b84c6e1f8a09cffb": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1071,7 +1071,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Skier小人": 1,
+                "68f25eba19a2b503d70dc28f": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1091,7 +1091,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Peacekeeper小人": 1,
+                "68f25eef19a2b503d70dc291": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1111,7 +1111,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Mechanic小人": 1,
+                "68f25f1201fb9de974058be4": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1131,7 +1131,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Ragman小人": 1,
+                "68f25f3a5d977110860c3350": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1151,7 +1151,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Jaeger小人": 1,
+                "68f25faa22c8979ee308f4da": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1171,7 +1171,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Lightkeeper小人": 1,
+                "68f25fdf928cd23ddf0471fb": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1191,7 +1191,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "Ref小人": 1,
+                "68f26063b2b53abd200b9553": 1,
                 "金块": 1,
                 "英雄之证": 1
             }
@@ -1252,7 +1252,7 @@
         "Require": {
             "Tool": {},
             "Item": {
-                "SiegeR": 1,
+                "68947a4be4bf255d1b0ca746": 1,
                 "英雄之证": 1
             }
         }

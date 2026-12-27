@@ -274,35 +274,35 @@ namespace VulcanMod
                 switch (botRoleLower)
                 {
                     case "bossbully":
-                        AddLootToInventory(__result.Inventory, "宿舍楼管理员钥匙".ConvertHashID(), "Pockets", __result, context);
-                        AddLootToInventory(__result.Inventory, ItemTpl.INFO_NOTE_WITH_CODE_WORD_VORON, "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, "宿舍管理员钥匙".ConvertHashID(), "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_NOTE_WITH_CODE_WORD_VORON, "Pockets", __result, context);
                         break;
                     case "bosstagilla":
                         AddLootToInventory(__result.Inventory, "仿制工厂钥匙".ConvertHashID(), "Pockets", __result, context);
-                        AddLootToInventory(__result.Inventory, ItemTpl.INFO_NOTE_WITH_CODE_WORD_ARK, "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_NOTE_WITH_CODE_WORD_ARK, "Pockets", __result, context);
                         break;
                     case "bosstagillaagro":
                         AddLootToInventory(__result.Inventory, ItemTpl.KEY_ARIADNE_SYMBOL, "Pockets", __result, context);
                         break;
                     case "bosssanitar":
                         AddLootToInventory(__result.Inventory, "疗养院管理员钥匙".ConvertHashID(), "Pockets", __result, context);
-                        AddLootToInventory(__result.Inventory, ItemTpl.INFO_NOTE_WITH_CODE_WORD_HEARTBEAT, "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_NOTE_WITH_CODE_WORD_HEARTBEAT, "Pockets", __result, context);
                         break;
                     case "bosskilla":
                         AddLootToInventory(__result.Inventory, "仿制11SR".ConvertHashID(), "Pockets", __result, context);
                         break;
                     case "bossgluhar":
                         AddLootToInventory(__result.Inventory, "储备站管理员钥匙".ConvertHashID(), "Pockets", __result, context);
-                        AddLootToInventory(__result.Inventory, ItemTpl.INFO_MINEFIELD_MAP_RESERVE, "Pockets", __result, context);
+                        AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_MINEFIELD_MAP_RESERVE, "Pockets", __result, context);
                         break;
                     case "bosskojaniy":
                         {
-                            AddLootToInventory(__result.Inventory, ItemTpl.INFO_MINEFIELD_MAP_WOODS, "Pockets", __result, context);
+                            AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_MINEFIELD_MAP_WOODS, "Pockets", __result, context);
                         }
                         break;
                     case "bossboar":
                         {
-                            AddLootToInventory(__result.Inventory, ItemTpl.INFO_NOTE_WITH_CODE_WORD_ONYX, "Pockets", __result, context);
+                            AddLootToInventory(__result.Inventory, ItemTpl.SECRETEXIT_NOTE_WITH_CODE_WORD_ONYX, "Pockets", __result, context);
                         }
                         break;
                     case "sectantpriest":
@@ -312,8 +312,8 @@ namespace VulcanMod
                 if (botNickName == "Obsidian")
                 {
                     AddLootToInventory(__result.Inventory, "实验室管理员钥匙卡".ConvertHashID(), "Pockets", __result, context);
-                    AddLootToInventory(__result.Inventory, "黑L4G24夜视仪支架".ConvertHashID(), "Backpack", __result, context);
-                    AddLootToInventory(__result.Inventory, "PVS31A".ConvertHashID(), "Backpack", __result, context);
+                    AddLootToInventory(__result.Inventory, ItemTpl.MOUNT_WILCOX_L4G24_NVG_MOUNT_BLACK, "Backpack", __result, context);
+                    AddLootToInventory(__result.Inventory, ItemTpl.NIGHTVISION_L3HARRIS_PVS31A_NIGHT_VISION_GOGGLES, "Backpack", __result, context);
 
                 }
                 if (alterBossName.Contains(botNickName))
@@ -614,8 +614,9 @@ namespace VulcanMod
                 //防止思路断掉, 打个备注
                 //接下来取物品大小覆盖到map上完成最终成果
                 //回来了, 继续
-                if (item.Location == null) continue;
-                var location = (ItemLocation)item.Location;
+                // 5.0.0 正式版起 Item.Location 是 union ItemLocationOrIndex(ItemLocation, int)
+                //   （int 是弹链在弹匣里的索引）；只有它是 ItemLocation 时才是格子坐标
+                if (!(item.Location is ItemLocation location)) continue;
                 containerMap.TryGetValue(item.SlotId, out var map);
                 if (map == null) continue;
                 var itemwidth = location.R == ItemRotation.Horizontal ? itemTemplate.Properties.Width : itemTemplate.Properties.Height;

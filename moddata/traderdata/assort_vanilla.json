@@ -1804,7 +1804,7 @@
         "Item": [
             {
                 "_id": "黑PEQ15战术设备",
-                "_tpl": "黑PEQ15",
+                "_tpl": "68bedc0365e7dcf94f0cb0fc",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1829,7 +1829,7 @@
         "Item": [
             {
                 "_id": "黄DT20脚架护木出售",
-                "_tpl": "黄DT20脚架护木",
+                "_tpl": "680f47b20407db2e550c4311",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1854,7 +1854,7 @@
         "Item": [
             {
                 "_id": "黄DT16脚架护木出售",
-                "_tpl": "黄DT16脚架护木",
+                "_tpl": "680f55b71e275ac1230f2dc6",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1879,7 +1879,7 @@
         "Item": [
             {
                 "_id": "黑DT20脚架护木出售",
-                "_tpl": "黑DT20脚架护木",
+                "_tpl": "680f55788692125dc00a3354",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1904,7 +1904,7 @@
         "Item": [
             {
                 "_id": "黑DT16脚架护木出售",
-                "_tpl": "黑DT16脚架护木",
+                "_tpl": "680f5953b93ecb502102816a",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1929,7 +1929,7 @@
         "Item": [
             {
                 "_id": "黑DT20护木出售",
-                "_tpl": "黑DT20护木",
+                "_tpl": "68109a1f327033533604170a",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1954,7 +1954,7 @@
         "Item": [
             {
                 "_id": "黑DT16护木出售",
-                "_tpl": "黑DT16护木",
+                "_tpl": "6810aa1474bf67765c02e91a",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -1979,7 +1979,7 @@
         "Item": [
             {
                 "_id": "黄DT20护木出售",
-                "_tpl": "黄DT20护木",
+                "_tpl": "681096b551511048940afed9",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2004,7 +2004,7 @@
         "Item": [
             {
                 "_id": "黄DT16护木出售",
-                "_tpl": "黄DT16护木",
+                "_tpl": "6810a469f6c2827d680d1f4c",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2029,7 +2029,7 @@
         "Item": [
             {
                 "_id": "黄DT迷你护木出售",
-                "_tpl": "黄DT迷你护木",
+                "_tpl": "6810ca87002deee76b04970b",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2054,7 +2054,7 @@
         "Item": [
             {
                 "_id": "黑DT迷你护木出售",
-                "_tpl": "黑DT迷你护木",
+                "_tpl": "6810d3d8dc7bbeec2f0081c9",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2079,7 +2079,7 @@
         "Item": [
             {
                 "_id": "DT16脚架出售",
-                "_tpl": "DT16脚架",
+                "_tpl": "680f6d9a4d7624d36e06527b",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2104,7 +2104,7 @@
         "Item": [
             {
                 "_id": "DT20脚架出售",
-                "_tpl": "DT20脚架",
+                "_tpl": "680f7e4aeee716732708e84e",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2129,7 +2129,7 @@
         "Item": [
             {
                 "_id": "黄DT20枪管出售",
-                "_tpl": "黄DT20枪管",
+                "_tpl": "680f87118c5d2ff9020005cd",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2154,7 +2154,7 @@
         "Item": [
             {
                 "_id": "黑DT20枪管出售",
-                "_tpl": "黑DT20枪管",
+                "_tpl": "680f87196d09c2f0740dd527",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2183,7 +2183,7 @@
         "Item": [
             {
                 "_id": "RPD现代护木出售",
-                "_tpl": "RPD现代护木",
+                "_tpl": "68305fdc84a12bb973021fc0",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2208,7 +2208,7 @@
         "Item": [
             {
                 "_id": "RPD现代枪管出售",
-                "_tpl": "RPD现代枪管",
+                "_tpl": "6830601984a12bb973021fc2",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2237,7 +2237,7 @@
         "Item": [
             {
                 "_id": "RPD现代枪托出售",
-                "_tpl": "RPD现代枪托",
+                "_tpl": "683060403b1bb49282023611",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {
@@ -2266,7 +2266,7 @@
         "Item": [
             {
                 "_id": "RPD现代枪口出售",
-                "_tpl": "RPD现代枪口",
+                "_tpl": "6830606e84a12bb973021fd0",
                 "parentId": "hideout",
                 "slotId": "hideout",
                 "upd": {

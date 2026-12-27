@@ -4,6 +4,9 @@
     <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>VulcanInfinity</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- 5.0.0 正式版服务端用了 C# 15 的 union 类型（Item.Location : ItemLocationOrIndex），
+         消费方读取 ItemLocationOrIndex 时也必须用 C# 15 -->
+    <LangVersion>preview</LangVersion>
     <Nullable>enable</Nullable>
     <OutputType>Library</OutputType>
     <NoWarn>CS0618;CS8622</NoWarn>
